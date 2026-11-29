@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-22T15:20:49+01:00",
+ "updated": "2026-11-29T03:57:17Z",
  "base": "https://raw.githubusercontent.com/foonerd/glass_templates/main/",
  "templates": [
   {
@@ -5519,20 +5519,36 @@
    "thumb": "catalog/thumbs/1280x720_glass_looks.jpg"
   },
   {
-   "name": "1280x720_glass_movie",
+   "name": "1280x720_glass_theatre",
    "category": "templates_peppy_spectrum",
    "kind": "meter+spectrum",
    "width": 1280,
    "height": 720,
-   "zip": "templates_peppy_spectrum/1280/720/1280x720_glass_movie.zip",
-   "bytes": 204957,
-   "sha256": "004aa56cde0859fe3e6dedf0ee902ddd25e07fbab2d55e1d45e3f6c530985802",
+   "zip": "templates_peppy_spectrum/1280/720/1280x720_glass_theatre.zip",
+   "bytes": 496045,
+   "sha256": "3799c62a38766d0012d599b2c815db6faf1f75f12ae62ae2d34e633d1884f4e4",
    "units": [
+    {
+     "kind": "meter",
+     "install": "templates",
+     "from": "1280x720_glass_theatre/templates/1280x720_glass_theatre/",
+     "folder": "1280x720_glass_theatre",
+     "names": [
+      "studio",
+      "lamps",
+      "glow",
+      "wire",
+      "orbit",
+      "trace",
+      "pair",
+      "flat"
+     ]
+    },
     {
      "kind": "spectrum",
      "install": "templates_spectrum",
-     "from": "1280x720_glass_movie/templates_spectrum/1280x720_glass_movie/",
-     "folder": "1280x720_glass_movie",
+     "from": "1280x720_glass_theatre/templates_spectrum/1280x720_glass_theatre/",
+     "folder": "1280x720_glass_theatre",
      "names": [
       "studio",
       "lamps",
@@ -5544,26 +5560,10 @@
       "pair-right",
       "flat"
      ]
-    },
-    {
-     "kind": "meter",
-     "install": "templates",
-     "from": "1280x720_glass_movie/templates/1280x720_glass_movie/",
-     "folder": "1280x720_glass_movie",
-     "names": [
-      "studio",
-      "lamps",
-      "glow",
-      "wire",
-      "orbit",
-      "trace",
-      "pair",
-      "flat"
-     ]
     }
    ],
-   "preview": "templates_peppy_spectrum/1280/720/previews/1280x720_glass_movie.png",
-   "thumb": "catalog/thumbs/1280x720_glass_movie.jpg"
+   "preview": "templates_peppy_spectrum/1280/720/previews/1280x720_glass_theatre.png",
+   "thumb": "catalog/thumbs/1280x720_glass_theatre.jpg"
   },
   {
    "name": "1280x800_Alu_Glass",
