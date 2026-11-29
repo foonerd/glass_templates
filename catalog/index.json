@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T03:57:17Z",
+ "updated": "2026-11-29T08:41:49Z",
  "base": "https://raw.githubusercontent.com/foonerd/glass_templates/main/",
  "templates": [
   {
@@ -5257,8 +5257,8 @@
    "width": 1280,
    "height": 720,
    "zip": "templates_peppy_spectrum/1280/720/1280x720_Pioneer_PLX-500.zip",
-   "bytes": 4125695,
-   "sha256": "e0b6e7e49c613e54310be28d0d89774e844aaad5e912eeffbdbc1d3b17a6a720",
+   "bytes": 4125734,
+   "sha256": "03c77e1f1defcdd37a850946fd2a036d115e39fe620280ca1dc8f5f3df6ebc38",
    "units": [
     {
      "kind": "meter",
@@ -5387,8 +5387,8 @@
    "width": 1280,
    "height": 720,
    "zip": "templates_peppy_spectrum/1280/720/1280x720_glass_analyser.zip",
-   "bytes": 140520,
-   "sha256": "2bb835af807e85486d0289b4a3322aac7a32c63c971f37b9300bc40fbfa1bffe",
+   "bytes": 140559,
+   "sha256": "4cdda6e5ffcefde7042fbc10267839b691cf837bee3d6655f2d726db22449b44",
    "units": [
     {
      "kind": "spectrum",
@@ -5432,8 +5432,8 @@
    "width": 1280,
    "height": 720,
    "zip": "templates_peppy_spectrum/1280/720/1280x720_glass_looks.zip",
-   "bytes": 235845,
-   "sha256": "db124a36001b368d6b454a23a1dbafa07a46d26ed26d81a8ea1a8cc3ab614c24",
+   "bytes": 235885,
+   "sha256": "e9af998eb6b1262bb305f77b267e854243e0e67f86d8deaee2d7daa4c9f615dd",
    "units": [
     {
      "kind": "spectrum",
@@ -5525,8 +5525,8 @@
    "width": 1280,
    "height": 720,
    "zip": "templates_peppy_spectrum/1280/720/1280x720_glass_theatre.zip",
-   "bytes": 496045,
-   "sha256": "3799c62a38766d0012d599b2c815db6faf1f75f12ae62ae2d34e633d1884f4e4",
+   "bytes": 496082,
+   "sha256": "0b158b50fdbef4dccd65b83f25386c04d9bcf08e2183fd543fbda36d642ee8e7",
    "units": [
     {
      "kind": "meter",
@@ -5828,8 +5828,8 @@
    "width": 1280,
    "height": 800,
    "zip": "templates_peppy_spectrum/1280/800/1280x800_Naim_NAC_332.zip",
-   "bytes": 1529852,
-   "sha256": "afd4c239b483c45bc8e95fdd743dd19f9d161e674f15d579fe60138bd85caa3d",
+   "bytes": 1529898,
+   "sha256": "65a256b9d80685cd448d3ff306649ff278969e8d1bf140ae894a2569227b3bde",
    "units": [
     {
      "kind": "meter",
@@ -6793,8 +6793,8 @@
    "width": 1920,
    "height": 1080,
    "zip": "templates_peppy_spectrum/1920/1080/1920x1080_g5_TapeTouch.zip",
-   "bytes": 42003880,
-   "sha256": "a05342ad65cba24c160a1ef829c20581abe75ee08496af81c1d5eae581820af7",
+   "bytes": 42003882,
+   "sha256": "934e002dcec0b6412f599c31d8342ac8e2aa3fdaf2ead26832abe578cdda8411",
    "units": [
     {
      "kind": "meter",
@@ -6842,8 +6842,8 @@
    "width": 1920,
    "height": 1080,
    "zip": "templates_peppy_spectrum/1920/1080/1920x1080_g5_TouchCD.zip",
-   "bytes": 41350541,
-   "sha256": "3cc5b96969592df14558392e38e0937ac49fc3e05e7b0b41275557155cbce869",
+   "bytes": 41350548,
+   "sha256": "9b025bda6b40df6b7846ec38da20b232bf56cf53968db386fdd9875a1d109358",
    "units": [
     {
      "kind": "meter",
@@ -6907,8 +6907,8 @@
    "width": 1920,
    "height": 1080,
    "zip": "templates_peppy_spectrum/1920/1080/1920x1080_g5_TouchCassette.zip",
-   "bytes": 50513162,
-   "sha256": "e595c5929aabe0560fc43be299aa472ea56aa47aa1c7b075658d6a1d1ec1a85f",
+   "bytes": 50513171,
+   "sha256": "6a555736ef149b128e7f7b4b9db18610df6029f037d2eee1711abeadf693c435",
    "units": [
     {
      "kind": "meter",
@@ -6968,8 +6968,8 @@
    "width": 1920,
    "height": 1080,
    "zip": "templates_peppy_spectrum/1920/1080/1920x1080_g5_TouchMetGBS.zip",
-   "bytes": 37909607,
-   "sha256": "99027fb4625eb904cddee8957b61ab114a02c0f13a2629fa34149dc3f535b756",
+   "bytes": 37909603,
+   "sha256": "255adf1f500d609f29126222a263dbfc671039fe82fd3e9dff3e9314fd02060b",
    "units": [
     {
      "kind": "meter",
@@ -7025,8 +7025,8 @@
    "width": 1920,
    "height": 1080,
    "zip": "templates_peppy_spectrum/1920/1080/1920x1080_g5_TouchVideo.zip",
-   "bytes": 19670579,
-   "sha256": "3e8a95f50fa199dfec089a850a69733db97343dc46bb4f4f82eabac03249053a",
+   "bytes": 19670578,
+   "sha256": "59624320678c5d7663aead324f9f8ac09fcccc33fb48859144a2438f360520ca",
    "units": [
     {
      "kind": "meter",
@@ -7075,8 +7075,8 @@
    "width": 1920,
    "height": 1080,
    "zip": "templates_peppy_spectrum/1920/1080/1920x1080_g5_TurnTouch.zip",
-   "bytes": 30458435,
-   "sha256": "46616dcc96dd077c6693d648e31c48716b3badeba479615277a29f209f3609a9",
+   "bytes": 30458438,
+   "sha256": "c1cc1d51eb9e0b8cf0a2aabe4056d8980bf973093bfe3e9b548944eb91cf85cc",
    "units": [
     {
      "kind": "meter",
