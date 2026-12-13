@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-19T18:43:47+01:00",
+ "updated": "2026-12-13T12:48:14+01:00",
  "base": "https://raw.githubusercontent.com/foonerd/glass_templates/main/",
  "templates": [
   {
@@ -6968,8 +6968,8 @@
    "width": 1920,
    "height": 1080,
    "zip": "templates_peppy_spectrum/1920/1080/1920x1080_g5_TouchMetGBS.zip",
-   "bytes": 37909607,
-   "sha256": "99027fb4625eb904cddee8957b61ab114a02c0f13a2629fa34149dc3f535b756",
+   "bytes": 50136641,
+   "sha256": "4844aeb4870a33d07829f5a5c183ca034642b6263799183814f1ab99e202a5e8",
    "units": [
     {
      "kind": "meter",
@@ -6988,7 +6988,11 @@
       "809G5_Technics_Silver Touch",
       "810G5_Audio Research Touch",
       "811G5_Akai Reverse Touch",
-      "812G5_Burmaster Touch"
+      "812G5_Burmaster Touch",
+      "813G5_Sony ES Touch",
+      "814G5_Dark Spotify Touch",
+      "815G5_Sony TAN77 Touch",
+      "816G5_Pioneer M90 Touch"
      ]
     },
     {
@@ -7011,7 +7015,11 @@
       "Akai",
       "Hel",
       "Burm",
-      "MarBL"
+      "MarBL",
+      "ES",
+      "Dark",
+      "SonyT",
+      "Pioneer"
      ]
     }
    ],
@@ -7025,8 +7033,8 @@
    "width": 1920,
    "height": 1080,
    "zip": "templates_peppy_spectrum/1920/1080/1920x1080_g5_TouchVideo.zip",
-   "bytes": 9334787,
-   "sha256": "5ba0e7f3826ced94f29f9c6c20c20f8bb2202433629b0fcad7a53ccf03f6326a",
+   "bytes": 19670579,
+   "sha256": "3e8a95f50fa199dfec089a850a69733db97343dc46bb4f4f82eabac03249053a",
    "units": [
     {
      "kind": "meter",
@@ -7035,11 +7043,14 @@
      "folder": "1920x1080_g5_TouchVideo",
      "names": [
       "900G5_Touch Video1",
-      "901G5_Touch Video2",
-      "902G5_Touch Video3",
-      "903G5_Touch Video4",
+      "901G5_Grandioso Video",
+      "902G5_SonyK770 Video",
+      "903G5_Touch Video3",
       "904G5_Touch Video5",
-      "905G5_Touch Video6"
+      "905G5_Touch Video @nerd",
+      "906G5_Otari Video",
+      "907G5_ShanlingCD Video",
+      "908G5_Teufel Video"
      ]
     },
     {
@@ -7050,15 +7061,15 @@
      "names": [
       "Video-left",
       "Video-right",
-      "Video2-left",
-      "Video2-right",
-      "Video3-left",
-      "Video3-right",
-      "Video4-left",
-      "Video4-right",
       "Video5-left",
       "Video5-right",
-      "Video6"
+      "Video6",
+      "trace",
+      "Gran",
+      "Cas3",
+      "OTA",
+      "MCIN7",
+      "Teufel"
      ]
     }
    ],
