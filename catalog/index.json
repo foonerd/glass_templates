@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13T18:14:01+01:00",
+ "updated": "2026-12-14T17:24:04+01:00",
  "base": "https://raw.githubusercontent.com/foonerd/glass_templates/main/",
  "templates": [
   {
@@ -6755,38 +6755,6 @@
    "thumb": "catalog/thumbs/1920x1080_cd_changer_4.jpg"
   },
   {
-   "name": "1920x1080_g5_721_ms",
-   "category": "templates_peppy_spectrum",
-   "kind": "meter+spectrum",
-   "width": 1920,
-   "height": 1080,
-   "zip": "templates_peppy_spectrum/1920/1080/1920x1080_g5_721_ms.zip",
-   "bytes": 6282752,
-   "sha256": "4397101fee8a8db8e2e7f97a520ec374f159df334fcbe9dd3d80f66ccd6bf501",
-   "units": [
-    {
-     "kind": "meter",
-     "install": "templates",
-     "from": "1920x1080_g5_721_ms/templates/1920x1080_g5_721_ms/",
-     "folder": "1920x1080_g5_721_ms",
-     "names": [
-      "121G5_Pioneer S+M"
-     ]
-    },
-    {
-     "kind": "spectrum",
-     "install": "templates_spectrum",
-     "from": "1920x1080_g5_721_ms/templates_spectrum/1920x1080_g5_721_ms/",
-     "folder": "1920x1080_g5_721_ms",
-     "names": [
-      "Pioneer"
-     ]
-    }
-   ],
-   "preview": "templates_peppy_spectrum/1920/1080/previews/1920x1080_g5_721_ms.png",
-   "thumb": "catalog/thumbs/1920x1080_g5_721_ms.jpg"
-  },
-  {
    "name": "1920x1080_g5_TapeTouch",
    "category": "templates_peppy_spectrum",
    "kind": "meter+spectrum",
@@ -6834,71 +6802,6 @@
    ],
    "preview": "templates_peppy_spectrum/1920/1080/previews/1920x1080_g5_TapeTouch.png",
    "thumb": "catalog/thumbs/1920x1080_g5_TapeTouch.jpg"
-  },
-  {
-   "name": "1920x1080_g5_TouchCD",
-   "category": "templates_peppy_spectrum",
-   "kind": "meter+spectrum",
-   "width": 1920,
-   "height": 1080,
-   "zip": "templates_peppy_spectrum/1920/1080/1920x1080_g5_TouchCD.zip",
-   "bytes": 41350541,
-   "sha256": "3cc5b96969592df14558392e38e0937ac49fc3e05e7b0b41275557155cbce869",
-   "units": [
-    {
-     "kind": "meter",
-     "install": "templates",
-     "from": "1920x1080_g5_TouchCD/",
-     "folder": "1920x1080_g5_TouchCD",
-     "names": [
-      "650G5_McIntoshCD Touch",
-      "651G5_KenwoodCD Touch",
-      "652G5_Kenwood Ver_Touch",
-      "653G5_FreeCD Touch",
-      "654G5_VertereCD Touch",
-      "655G5_Mion_Touch",
-      "656G5_ShanlingCD Touch",
-      "657G5_LG_Thinkya Touch",
-      "658G5_Syitren Touch"
-     ]
-    },
-    {
-     "kind": "meter",
-     "install": "templates",
-     "from": "1920x1080_g5_TouchCD/templates/1920x1080_g5_TouchCD/",
-     "folder": "1920x1080_g5_TouchCD",
-     "names": [
-      "650G5_McIntoshCD Touch",
-      "651G5_KenwoodCD Touch",
-      "652G5_Kenwood Ver_Touch",
-      "653G5_FreeCD Touch",
-      "654G5_VertereCD Touch",
-      "655G5_Mion_Touch",
-      "656G5_ShanlingCD Touch",
-      "657G5_LG_Thinkya Touch",
-      "658G5_Syitren Touch"
-     ]
-    },
-    {
-     "kind": "spectrum",
-     "install": "templates_spectrum",
-     "from": "1920x1080_g5_TouchCD/templates_spectrum/1920x1080_g5_TouchCD/",
-     "folder": "1920x1080_g5_TouchCD",
-     "names": [
-      "MCIN1",
-      "MCIN2",
-      "MCIN3",
-      "MCIN4",
-      "MCIN5",
-      "MCIN6",
-      "MCIN7",
-      "MCIN8",
-      "MCIN9"
-     ]
-    }
-   ],
-   "preview": "templates_peppy_spectrum/1920/1080/previews/1920x1080_g5_TouchCD.png",
-   "thumb": "catalog/thumbs/1920x1080_g5_TouchCD.jpg"
   },
   {
    "name": "1920x1080_g5_TouchCassette",
