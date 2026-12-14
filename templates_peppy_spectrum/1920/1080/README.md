@@ -230,29 +230,6 @@ Or press Install on the Catalog tab of the Glass Manager.
 
 ---
 
-## 1920x1080_g5_721_ms
-
-![1920x1080_g5_721_ms](previews/1920x1080_g5_721_ms.png)
-
-| Property | Value |
-|----------|-------|
-| Meter Name | 121G5_Pioneer S+M |
-| Meter Type | circular |
-| Extended Config | Yes |
-| Spectrum | Yes |
-| Album Art | Yes |
-
-**Download:** [1920x1080_g5_721_ms.zip](1920x1080_g5_721_ms.zip)
-
-**Install (both required):**
-1. Extract the zip file
-2. Copy `templates/` contents to `/data/INTERNAL/glass/templates/`
-3. Copy `templates_spectrum/` contents to `/data/INTERNAL/glass/templates_spectrum/`
-
-Or press Install on the Catalog tab of the Glass Manager.
-
----
-
 ## 1920x1080_g5_TapeTouch
 
 ![1920x1080_g5_TapeTouch](previews/1920x1080_g5_TapeTouch.png)
@@ -280,52 +257,6 @@ Or press Install on the Catalog tab of the Glass Manager.
 **Download:** [1920x1080_g5_TapeTouch.zip](1920x1080_g5_TapeTouch.zip)
 
 **Uses the spectrum analyser, interactive buttons, Glass-only meter keys.**
-
-**Install (both required):**
-1. Extract the zip file
-2. Copy `templates/` contents to `/data/INTERNAL/glass/templates/`
-3. Copy `templates_spectrum/` contents to `/data/INTERNAL/glass/templates_spectrum/`
-
-Or press Install on the Catalog tab of the Glass Manager.
-
----
-
-## 1920x1080_g5_TouchCD
-
-![1920x1080_g5_TouchCD](previews/1920x1080_g5_TouchCD.png)
-
-| Property | Value |
-|----------|-------|
-| Template Pack | Yes (18 templates) |
-| Meter Type | circular |
-| Extended Config | Yes |
-| Spectrum | Yes |
-| Album Art | Yes |
-
-**Included Meters:**
-
-- 650G5_McIntoshCD Touch
-- 651G5_KenwoodCD Touch
-- 652G5_Kenwood Ver_Touch
-- 653G5_FreeCD Touch
-- 654G5_VertereCD Touch
-- 655G5_Mion_Touch
-- 656G5_ShanlingCD Touch
-- 657G5_LG_Thinkya Touch
-- 658G5_Syitren Touch
-- 650G5_McIntoshCD Touch
-- 651G5_KenwoodCD Touch
-- 652G5_Kenwood Ver_Touch
-- 653G5_FreeCD Touch
-- 654G5_VertereCD Touch
-- 655G5_Mion_Touch
-- 656G5_ShanlingCD Touch
-- 657G5_LG_Thinkya Touch
-- 658G5_Syitren Touch
-
-**Download:** [1920x1080_g5_TouchCD.zip](1920x1080_g5_TouchCD.zip)
-
-**Uses the spectrum analyser, interactive buttons, Glass-only meter keys, pictures that cover their box.**
 
 **Install (both required):**
 1. Extract the zip file
