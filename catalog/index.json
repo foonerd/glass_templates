@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17T19:51:48+01:00",
+ "updated": "2026-12-17T19:58:38+01:00",
  "base": "https://raw.githubusercontent.com/foonerd/glass_templates/main/",
  "templates": [
   {
@@ -6928,37 +6928,9 @@
    "width": 1920,
    "height": 1080,
    "zip": "templates_peppy_spectrum/1920/1080/1920x1080_g5_TouchMetGBS.zip",
-   "bytes": 59469695,
-   "sha256": "9ac31eaacf2da1faafe93615d3fd9f80fa3d64cd6be6637686177fe76ac3c0b3",
+   "bytes": 59470553,
+   "sha256": "7a401f4f1fa7e1dc533b9eb15947b20799cd3e6da7809a7c5674e88324df94e4",
    "units": [
-    {
-     "kind": "meter",
-     "install": "templates",
-     "from": "1920x1080_g5_TouchMetGBS/templates/1920x1080_g5_TouchMetGBS/",
-     "folder": "1920x1080_g5_TouchMetGBS",
-     "names": [
-      "801G5_Accuphase Mon Touch",
-      "802G5_Luxman Touch",
-      "803G5_Pioneer Touch",
-      "804G5_Hellix Touch",
-      "805G5_McIntosh MonoTouch",
-      "806G5_Sansui Touch",
-      "807G5_Marantz Touch",
-      "808G5_Marantz Black Touch",
-      "809G5_Technics_Silver Touch",
-      "810G5_Audio Research Touch",
-      "811G5_Akai Reverse Touch",
-      "812G5_Burmaster Touch",
-      "813G5_Sony ES Touch",
-      "814G5_Dark Spotify Touch",
-      "815G5_Sony TAN77 Touch",
-      "816G5_Pioneer M90 Touch",
-      "817G5_T+A Touch",
-      "818G5_Teufel Touch",
-      "819G5_Onkyo Touch",
-      "820G5_MacS Touch"
-     ]
-    },
     {
      "kind": "spectrum",
      "install": "templates_spectrum",
@@ -6988,6 +6960,34 @@
       "Teufel",
       "Onkyo",
       "MacS"
+     ]
+    },
+    {
+     "kind": "meter",
+     "install": "templates",
+     "from": "1920x1080_g5_TouchMetGBS/templates/1920x1080_g5_TouchMetGBS/",
+     "folder": "1920x1080_g5_TouchMetGBS",
+     "names": [
+      "801G5_Accuphase Mon Touch",
+      "802G5_Luxman Touch",
+      "803G5_Pioneer Touch",
+      "804G5_Hellix Touch",
+      "805G5_McIntosh MonoTouch",
+      "806G5_Sansui Touch",
+      "807G5_Marantz Touch",
+      "808G5_Marantz Black Touch",
+      "809G5_Technics_Silver Touch",
+      "810G5_Audio Research Touch",
+      "811G5_Akai Reverse Touch",
+      "812G5_Burmaster Touch",
+      "813G5_Sony ES Touch",
+      "814G5_Dark Spotify Touch",
+      "815G5_Sony TAN77 Touch",
+      "816G5_Pioneer M90 Touch",
+      "817G5_T+A Touch",
+      "818G5_Teufel Touch",
+      "819G5_Onkyo Touch",
+      "820G5_MacS Touch"
      ]
     }
    ],
