@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T19:59:20+01:00",
+ "updated": "2026-12-17T19:51:48+01:00",
  "base": "https://raw.githubusercontent.com/foonerd/glass_templates/main/",
  "templates": [
   {
@@ -6928,8 +6928,8 @@
    "width": 1920,
    "height": 1080,
    "zip": "templates_peppy_spectrum/1920/1080/1920x1080_g5_TouchMetGBS.zip",
-   "bytes": 50136641,
-   "sha256": "4844aeb4870a33d07829f5a5c183ca034642b6263799183814f1ab99e202a5e8",
+   "bytes": 59469695,
+   "sha256": "9ac31eaacf2da1faafe93615d3fd9f80fa3d64cd6be6637686177fe76ac3c0b3",
    "units": [
     {
      "kind": "meter",
@@ -6952,7 +6952,11 @@
       "813G5_Sony ES Touch",
       "814G5_Dark Spotify Touch",
       "815G5_Sony TAN77 Touch",
-      "816G5_Pioneer M90 Touch"
+      "816G5_Pioneer M90 Touch",
+      "817G5_T+A Touch",
+      "818G5_Teufel Touch",
+      "819G5_Onkyo Touch",
+      "820G5_MacS Touch"
      ]
     },
     {
@@ -6979,7 +6983,11 @@
       "ES",
       "Dark",
       "SonyT",
-      "Pioneer"
+      "Pioneer",
+      "TA",
+      "Teufel",
+      "Onkyo",
+      "MacS"
      ]
     }
    ],

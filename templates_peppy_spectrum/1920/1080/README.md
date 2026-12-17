@@ -357,7 +357,7 @@ Or press Install on the Catalog tab of the Glass Manager.
 
 | Property | Value |
 |----------|-------|
-| Template Pack | Yes (16 templates) |
+| Template Pack | Yes (20 templates) |
 | Meter Type | circular |
 | Extended Config | Yes |
 | Spectrum | Yes |
@@ -381,6 +381,10 @@ Or press Install on the Catalog tab of the Glass Manager.
 - 814G5_Dark Spotify Touch
 - 815G5_Sony TAN77 Touch
 - 816G5_Pioneer M90 Touch
+- 817G5_T+A Touch
+- 818G5_Teufel Touch
+- 819G5_Onkyo Touch
+- 820G5_MacS Touch
 
 **Download:** [1920x1080_g5_TouchMetGBS.zip](1920x1080_g5_TouchMetGBS.zip)
 
