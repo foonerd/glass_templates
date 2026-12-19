@@ -188,9 +188,9 @@ Or press Install on the Catalog tab of the Glass Manager.
 
 ---
 
-## 1280x720_glass_movie
+## 1280x720_glass_theatre
 
-![1280x720_glass_movie](previews/1280x720_glass_movie.png)
+![1280x720_glass_theatre](previews/1280x720_glass_theatre.png)
 
 | Property | Value |
 |----------|-------|
@@ -211,7 +211,7 @@ Or press Install on the Catalog tab of the Glass Manager.
 - pair
 - flat
 
-**Download:** [1280x720_glass_movie.zip](1280x720_glass_movie.zip)
+**Download:** [1280x720_glass_theatre.zip](1280x720_glass_theatre.zip)
 
 **Uses the spectrum analyser, interactive buttons, Glass-only meter keys, pictures that cover their box.**
 
