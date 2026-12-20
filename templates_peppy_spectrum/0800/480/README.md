@@ -4,6 +4,31 @@ Combined VU Meter + Spectrum templates (self-contained with both parts).
 
 ---
 
+## 800x480_Pro-Ject_Metallica_M72
+
+![800x480_Pro-Ject_Metallica_M72](previews/800x480_Pro-Ject_Metallica_M72.png)
+
+| Property | Value |
+|----------|-------|
+| Meter Name | 800x480_Pro-Ject_Metallica_M72 |
+| Meter Type | circular |
+| Extended Config | Yes |
+| Spectrum | Yes |
+| Album Art | Yes |
+
+**Download:** [800x480_Pro-Ject_Metallica_M72.zip](800x480_Pro-Ject_Metallica_M72.zip)
+
+**Uses the spectrum analyser.**
+
+**Install (both required):**
+1. Extract the zip file
+2. Copy `templates/` contents to `/data/INTERNAL/glass/templates/`
+3. Copy `templates_spectrum/` contents to `/data/INTERNAL/glass/templates_spectrum/`
+
+Or press Install on the Catalog tab of the Glass Manager.
+
+---
+
 ## 800x480_as200-1custom_12
 
 ![800x480_as200-1custom_12](previews/800x480_as200-1custom_12.png)

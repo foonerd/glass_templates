@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19T12:09:36+01:00",
+ "updated": "2026-12-20T21:26:55+01:00",
  "base": "https://raw.githubusercontent.com/foonerd/glass_templates/main/",
  "templates": [
   {
@@ -4887,6 +4887,38 @@
    ],
    "preview": "template_peppy/3840/2160/previews/3840x2160_140g5_casette_780.png",
    "thumb": "catalog/thumbs/3840x2160_140g5_casette_780.jpg"
+  },
+  {
+   "name": "800x480_Pro-Ject_Metallica_M72",
+   "category": "templates_peppy_spectrum",
+   "kind": "meter+spectrum",
+   "width": 800,
+   "height": 480,
+   "zip": "templates_peppy_spectrum/0800/480/800x480_Pro-Ject_Metallica_M72.zip",
+   "bytes": 1537659,
+   "sha256": "5135c42581b6f2e1aafed091f2714fdae0666affe8ea7f52d6b7dc6c001f54f3",
+   "units": [
+    {
+     "kind": "meter",
+     "install": "templates",
+     "from": "800x480_Pro-Ject_Metallica_M72/templates/800x480_Pro-Ject_Metallica_M72/",
+     "folder": "800x480_Pro-Ject_Metallica_M72",
+     "names": [
+      "800x480_Pro-Ject_Metallica_M72"
+     ]
+    },
+    {
+     "kind": "spectrum",
+     "install": "templates_spectrum",
+     "from": "800x480_Pro-Ject_Metallica_M72/templates_spectrum/800x480_Pro-Ject_Metallica_M72/",
+     "folder": "800x480_Pro-Ject_Metallica_M72",
+     "names": [
+      "800x480_Pro-Ject_Metallica_M72"
+     ]
+    }
+   ],
+   "preview": "templates_peppy_spectrum/0800/480/previews/800x480_Pro-Ject_Metallica_M72.png",
+   "thumb": "catalog/thumbs/800x480_Pro-Ject_Metallica_M72.jpg"
   },
   {
    "name": "800x480_as200-1custom_12",
