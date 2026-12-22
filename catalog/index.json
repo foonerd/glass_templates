@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20T21:26:55+01:00",
+ "updated": "2026-12-22T16:38:09+01:00",
  "base": "https://raw.githubusercontent.com/foonerd/glass_templates/main/",
  "templates": [
   {
@@ -6897,8 +6897,8 @@
    "width": 1920,
    "height": 1080,
    "zip": "templates_peppy_spectrum/1920/1080/1920x1080_g5_TouchCassette.zip",
-   "bytes": 52233405,
-   "sha256": "3c6ed7b4ba031c7a9e0c498744a59e9a9540c0a5af61936b7a7f3686ab217be5",
+   "bytes": 65606395,
+   "sha256": "55e0f9a0b0d3aede5810e3f776b48bfddf36e26f1624681d46bce10c154fef0a",
    "units": [
     {
      "kind": "meter",
@@ -6921,7 +6921,11 @@
       "762G5_TEAC Silver Touch",
       "763G5_Sony TCK60 Touch",
       "764G5_AKAI MO1A Touch",
-      "765G5_Teac Cass tOUCH"
+      "765G5_Teac Cass Touch",
+      "765G5_Tascam 122_Touch",
+      "766G5_Akai GX7 Touch",
+      "767G5_Normende Touch",
+      "768G5_HitachiCass Touch"
      ]
     },
     {
@@ -6946,7 +6950,13 @@
       "SoOP",
       "AKAI-left",
       "AKAI-right",
-      "Teac2"
+      "Teac2",
+      "Tascam122-left",
+      "Tascam122-right",
+      "Akai_left",
+      "Akai_right",
+      "Norm",
+      "Hitachi"
      ]
     }
    ],

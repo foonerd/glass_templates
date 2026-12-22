@@ -313,7 +313,7 @@ Or press Install on the Catalog tab of the Glass Manager.
 
 | Property | Value |
 |----------|-------|
-| Template Pack | Yes (16 templates) |
+| Template Pack | Yes (20 templates) |
 | Meter Type | linear |
 | Extended Config | Yes |
 | Spectrum | Yes |
@@ -336,7 +336,11 @@ Or press Install on the Catalog tab of the Glass Manager.
 - 762G5_TEAC Silver Touch
 - 763G5_Sony TCK60 Touch
 - 764G5_AKAI MO1A Touch
-- 765G5_Teac Cass tOUCH
+- 765G5_Teac Cass Touch
+- 765G5_Tascam 122_Touch
+- 766G5_Akai GX7 Touch
+- 767G5_Normende Touch
+- 768G5_HitachiCass Touch
 
 **Download:** [1920x1080_g5_TouchCassette.zip](1920x1080_g5_TouchCassette.zip)
 
